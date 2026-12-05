@@ -56,10 +56,10 @@ Depending on the query and database permissions, SQL injection can expose unauth
 - Handle database errors securely.
 
 ## 8. Key Learning
-
+This exercise helped me understand how SQL injection can affect database query logic. I practised inspecting HTTP requests, modifying parameters and analysing responses using Burp Suite Repeater.
 
 ## 9. Evidence
-
+SQL-Injection01_lab_solved.png
 
 ---
 
