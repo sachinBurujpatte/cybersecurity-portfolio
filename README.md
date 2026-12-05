@@ -17,7 +17,7 @@ I am developing practical cybersecurity skills through hands-on labs, security t
 
 ## Technical Skills
 
-**Security Tools:** Burp Suite, Nmap, Nuclei, Wireshark, Gobuster, ffuf, Kali Linux.
+**Security Tools:** Burp Suite, Nmap, Nesus, Wireshark, Gobuster, ffuf, Kali Linux.
 
 **Security Concepts:** SQL Injection, Cross-Site Scripting (XSS), IDOR, Broken Access Control, CSRF, SSRF and API Security.
 
